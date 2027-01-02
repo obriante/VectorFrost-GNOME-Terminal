@@ -1,0 +1,15 @@
+# SPDX-FileCopyrightText: 2026-2027 VectorFrost contributors
+# SPDX-License-Identifier: GPL-3.0-or-later
+[/]
+background-color='#101720'
+cursor-background-color='#66dad4'
+cursor-colors-set=true
+cursor-foreground-color='#101720'
+font='Monospace 12'
+foreground-color='#dce7f1'
+highlight-background-color='#304c61'
+highlight-colors-set=true
+highlight-foreground-color='#ffffff'
+palette=['#263342', '#ff818c', '#89dbaa', '#f5ca7a', '#83baff', '#c4a4ff', '#64d9d4', '#dce7f1', '#899bae', '#ffabb0', '#a9efc3', '#ffdf9a', '#accfff', '#d9bfff', '#99f5ec', '#ffffff']
+use-system-font=true
+use-theme-colors=false
